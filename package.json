@@ -1,0 +1,12 @@
+{
+  "name": "lorence-and-nic",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A first monthsary flipbook letter",
+  "main": "server.js",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "start": "node server.js"
+  },
+  "engines": { "node": ">=18" }
+}
